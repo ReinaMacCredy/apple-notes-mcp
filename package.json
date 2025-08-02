@@ -1,0 +1,25 @@
+{
+  "name": "reina-apple-notes-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Enhanced Apple Notes MCP server with search, bulk operations, and workflow integration",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node server/test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.3"
+  },
+  "keywords": [
+    "mcp",
+    "apple-notes",
+    "macos",
+    "applescript",
+    "knowledge-management",
+    "notes",
+    "productivity"
+  ],
+  "author": "Reina MacCredy",
+  "license": "MIT"
+}
